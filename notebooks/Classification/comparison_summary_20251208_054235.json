@@ -1,0 +1,28 @@
+{
+    "dataset": "CIFAR-10",
+    "backbone": "Stable Diffusion 1.5",
+    "train_samples": 10000,
+    "val_samples": 2000,
+    "epochs": 10,
+    "results": {
+        "cleandift": {
+            "accuracy": 86.15,
+            "time": 483.6600558757782
+        },
+        "baseline_250": {
+            "accuracy": 75.4,
+            "time": 444.56252789497375
+        },
+        "baseline_500": {
+            "accuracy": 65.9,
+            "time": 516.4307270050049
+        }
+    },
+    "improvements": {
+        "vs_t250_absolute": 10.75,
+        "vs_t250_relative": 14.257294429708223,
+        "vs_t500_absolute": 20.25,
+        "vs_t500_relative": 30.728376327769347
+    },
+    "timestamp": "2025-12-08 05:41:40"
+}
